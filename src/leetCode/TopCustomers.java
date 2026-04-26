@@ -26,6 +26,7 @@ public class TopCustomers {
     }
 
     public static void main(String[] args) {
+    	
         List<Order> orders = new ArrayList<>();
 
         // Sample data
